@@ -52,7 +52,7 @@ I am passionate about software development, problem-solving, and building projec
 ## Connect With Me
 
 - GitHub: [https://github.com/yuvan-174](https://github.com/yuvan-174)
-- LinkedIn: [https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/yuvan-sundar-s-843033223/)
+- LinkedIn: https://www.linkedin.com/in/yuvan-sundar-s-843033223/
 - Email: syuvansurya@gmail.com
 
 ---
